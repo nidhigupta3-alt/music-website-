@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MelodyVerse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎵 MelodyVerse</h1>
+    <p>Discover, Blend & Share Music</p>
+</header>
+
+<nav>
+    <a href="#discover">Discover</a>
+    <a href="#blend">Blend Songs</a>
+    <a href="#community">Community</a>
+    <a href="#upload">Upload Music</a>
+</nav>
+
+<section class="hero">
+    <h2>Find Songs By Humming 🎤</h2>
+    <p>Hum a tune and discover matching songs.</p>
+    <button id="humBtn">Start Humming</button>
+    <p id="humStatus"></p>
+</section>
+
+<section id="discover">
+    <h2>🔥 Trending Songs</h2>
+
+    <div class="song-grid">
+        <div class="card">
+            <h3>Midnight Dreams</h3>
+            <p>Pop • 3:42</p>
+        </div>
+
+        <div class="card">
+            <h3>Neon Lights</h3>
+            <p>EDM • 4:01</p>
+        </div>
+
+        <div class="card">
+            <h3>Ocean Waves</h3>
+            <p>Lo-fi • 2:58</p>
+        </div>
+    </div>
+</section>
+
+<section id="blend">
+    <h2>🎶 Blend Songs</h2>
+
+    <select>
+        <option>Select Song 1</option>
+        <option>Midnight Dreams</option>
+        <option>Ocean Waves</option>
+    </select>
+
+    <select>
+        <option>Select Song 2</option>
+        <option>Neon Lights</option>
+        <option>Sunset Ride</option>
+    </select>
+
+    <select>
+        <option>Optional Song 3</option>
+        <option>Galaxy Beats</option>
+        <option>Rain Melody</option>
+    </select>
+
+    <button id="blendBtn">Create Blend</button>
+
+    <div id="blendResult"></div>
+</section>
+
+<section id="community">
+    <h2>💬 Music Community</h2>
+
+    <div class="chat-box">
+        <div id="messages"></div>
+
+        <input
+            type="text"
+            id="messageInput"
+            placeholder="Share your favorite genre..."
+        >
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+    </div>
+</section>
+
+<section id="upload">
+    <h2>⬆ Upload Your Music</h2>
+
+    <input type="file" id="musicFile">
+
+    <button onclick="uploadMusic()">
+        Upload Song
+    </button>
+
+    <p id="uploadStatus"></p>
+</section>
+
+<footer>
+    <p>© 2026 MelodyVerse</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
